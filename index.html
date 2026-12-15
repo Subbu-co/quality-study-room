@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Friendly, practical help with manual software testing and Java. Explore answers or send your question."
+    />
+    <meta name="theme-color" content="#f8f7f2" />
+    <title>Quality Study Room — Manual Testing & Java Help</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Quality Study Room home">
+        <span class="brand-mark" aria-hidden="true">q</span>
+        <span>quality<span class="brand-light">studyroom</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#learn">What you'll learn</a>
+        <a href="#answers">Quick answers</a>
+        <a class="nav-cta" href="#ask">Ask a question <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero page-width" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> A friendly place to figure it out</div>
+          <h1>Testing and Java,<br />made <span class="highlight">less puzzling.</span></h1>
+          <p class="hero-description">
+            Got a doubt about manual testing or Java? Get clear, practical explanations
+            and take the next step with confidence.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#ask">Ask your question <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#answers">Browse quick answers <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-note">
+            <span class="note-icon" aria-hidden="true">✳</span>
+            No question is too basic. Start wherever you are.
+          </div>
+        </div>
+
+        <div class="study-card" aria-label="Two learning paths: manual testing and Java">
+          <div class="card-topline">
+            <span class="card-kicker">YOUR LEARNING DESK</span>
+            <span class="online-indicator"><span></span> READY WHEN YOU ARE</span>
+          </div>
+          <div class="card-title">Choose a place<br />to start.</div>
+          <a class="path-row" href="#manual-testing">
+            <span class="path-icon testing-icon" aria-hidden="true">✓</span>
+            <span class="path-info"><strong>Manual testing</strong><small>Think like a tester</small></span>
+            <span class="path-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="path-row" href="#java">
+            <span class="path-icon java-icon" aria-hidden="true">J</span>
+            <span class="path-info"><strong>Java basics</strong><small>Build your coding confidence</small></span>
+            <span class="path-arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="card-foot"><span aria-hidden="true">✦</span> Learn one small thing at a time</div>
+          <span class="card-decoration decoration-one" aria-hidden="true"></span>
+          <span class="card-decoration decoration-two" aria-hidden="true"></span>
+        </div>
+      </section>
+
+      <section class="learning-section" id="learn">
+        <div class="page-width">
+          <div class="section-heading">
+            <div>
+              <span class="section-label">THE LEARNING CORNER</span>
+              <h2>Two subjects. Plenty of room to grow.</h2>
+            </div>
+            <p>Pick a topic, explore at your own pace, and ask whenever something doesn't click.</p>
+          </div>
+          <div class="learning-grid">
+            <article class="learning-card testing-card" id="manual-testing">
+              <div class="learning-card-head">
+                <span class="large-topic-icon testing-icon" aria-hidden="true">✓</span>
+                <span class="topic-number">01 / TESTING</span>
+              </div>
+              <h3>Manual testing</h3>
+              <p>Learn how to check software carefully, describe what you find, and help make products better.</p>
+              <div class="topic-tags"><span>Test cases</span><span>Bug reports</span><span>STLC</span></div>
+              <a href="#answers" class="card-link" data-filter-link="testing">Explore testing answers <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="learning-card java-card" id="java">
+              <div class="learning-card-head">
+                <span class="large-topic-icon java-icon" aria-hidden="true">J</span>
+                <span class="topic-number">02 / PROGRAMMING</span>
+              </div>
+              <h3>Java</h3>
+              <p>Get comfortable with the building blocks of Java and understand what your code is doing.</p>
+              <div class="topic-tags"><span>Classes</span><span>Variables</span><span>Methods</span></div>
+              <a href="#answers" class="card-link" data-filter-link="java">Explore Java answers <span aria-hidden="true">→</span></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="answers-section page-width" id="answers">
+        <div class="answers-intro">
+          <span class="section-label">A GOOD PLACE TO START</span>
+          <h2>Quick answers to common doubts.</h2>
+          <p>Search a topic or open a question. Still unsure? Send your own question below.</p>
+          <label class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <span class="visually-hidden">Search questions</span>
+            <input id="question-search" type="search" placeholder="Try “test case” or “Java class”" />
+            <kbd>/</kbd>
+          </label>
+          <div class="filter-row" role="group" aria-label="Filter answers by topic">
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All topics</button>
+            <button class="filter-button" type="button" data-filter="testing" aria-pressed="false">Manual testing</button>
+            <button class="filter-button" type="button" data-filter="java" aria-pressed="false">Java</button>
+          </div>
+        </div>
+        <div class="faq-list" id="faq-list">
+          <article class="faq-item" data-category="testing">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span class="faq-category">MANUAL TESTING</span>
+              <span class="faq-title">What is manual testing?</span>
+              <span class="faq-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Manual testing is checking an application yourself, without running automated test scripts. You follow steps, try realistic scenarios, compare what happens with what should happen, and report any problems you find.</p>
+            </div>
+          </article>
+          <article class="faq-item" data-category="testing">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span class="faq-category">MANUAL TESTING</span>
+              <span class="faq-title">What should a test case include?</span>
+              <span class="faq-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>A useful test case usually has a clear title, any preconditions, the steps to follow, and the expected result. A specific expected result makes it much easier to tell whether the feature works correctly.</p>
+            </div>
+          </article>
+          <article class="faq-item" data-category="testing">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span class="faq-category">MANUAL TESTING</span>
+              <span class="faq-title">How do I write a helpful bug report?</span>
+              <span class="faq-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Describe the issue in a short title, list the steps to reproduce it, and include what you expected versus what actually happened. Add useful details like the browser, device, or a screenshot when available.</p>
+            </div>
+          </article>
+          <article class="faq-item" data-category="java">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span class="faq-category">JAVA</span>
+              <span class="faq-title">What is a class in Java?</span>
+              <span class="faq-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>A class is a blueprint for creating objects. It describes the data (fields) and actions (methods) those objects can have. For example, a <code>Car</code> class might define a <code>color</code> field and a <code>drive()</code> method.</p>
+            </div>
+          </article>
+          <article class="faq-item" data-category="java">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span class="faq-category">JAVA</span>
+              <span class="faq-title">What is the difference between <code>==</code> and <code>equals()</code>?</span>
+              <span class="faq-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>For objects, <code>==</code> checks whether two references point to the same object. <code>equals()</code> can check whether two objects have equivalent content, when their class implements that comparison. For example, two different <code>String</code> objects can have equal text.</p>
+            </div>
+          </article>
+          <article class="faq-item" data-category="java">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span class="faq-category">JAVA</span>
+              <span class="faq-title">What is a variable?</span>
+              <span class="faq-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>A variable is a named place to store a value. In Java, you declare its type and name, then assign a value, for example: <code>int attempts = 3;</code>. The type tells Java what kind of value the variable can hold.</p>
+            </div>
+          </article>
+          <p class="empty-state" id="empty-state" hidden>No matching questions yet. Try another search, or <a href="#ask">ask your own question</a>.</p>
+        </div>
+      </section>
+
+      <section class="ask-section" id="ask">
+        <div class="ask-wrap page-width">
+          <div class="ask-copy">
+            <span class="section-label">YOUR TURN</span>
+            <h2>Still have a doubt?<br /><span>Let’s work it out.</span></h2>
+            <p>Share what you're stuck on. Your email app will open with your question ready to send.</p>
+            <div class="reply-note"><span class="reply-icon" aria-hidden="true">↗</span><span><strong>One question at a time</strong><small>Include what you've tried so far, if you can.</small></span></div>
+          </div>
+          <form class="question-form" id="question-form">
+            <label for="student-name">Your name <span>(optional)</span></label>
+            <input id="student-name" name="name" type="text" autocomplete="name" placeholder="What should I call you?" />
+            <label for="question-topic">What is your question about?</label>
+            <select id="question-topic" name="topic" required>
+              <option value="" selected disabled>Choose a topic</option>
+              <option>Manual testing</option>
+              <option>Java</option>
+              <option>Something else</option>
+            </select>
+            <label for="question-message">Your question</label>
+            <textarea id="question-message" name="question" rows="4" required placeholder="Tell me where you're getting stuck..."></textarea>
+            <button class="button button-primary submit-button" type="submit">Prepare my email <span aria-hidden="true">↗</span></button>
+            <p class="form-note" id="form-note">This opens your email app; your question is sent only when you press send there.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer page-width">
+      <a class="brand footer-brand" href="#home">
+        <span class="brand-mark" aria-hidden="true">q</span>
+        <span>quality<span class="brand-light">studyroom</span></span>
+      </a>
+      <p>Keep learning. Keep asking. You’ve got this.</p>
+      <a href="#home" class="back-to-top">Back to top ↑</a>
+    </footer>
+  </body>
+</html>
